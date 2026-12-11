@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="NEX AI - دستیار هوشمند شما">
+  <title>NEX AI | دستیار هوشمند</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-icon">N</div><div><b>NEX AI</b><small>دستیار هوشمند</small></div></div>
+      <button id="newChat" class="new-chat">＋ گفت‌وگوی جدید</button>
+      <div class="side-label">گفت‌وگوهای اخیر</div>
+      <div id="history" class="history"></div>
+      <div class="side-bottom"><span class="status-dot"></span><span id="statusText">در حال بررسی اتصال...</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button id="menuBtn" class="menu-btn" aria-label="منو">☰</button><div class="top-title">NEX AI <span>نسخه وب</span></div><button id="clearBtn" class="clear-btn">پاک‌کردن گفتگو</button></header>
+      <section id="chat" class="chat">
+        <div id="welcome" class="welcome">
+          <div class="orb">N</div>
+          <h1>سلام! من NEX AI هستم</h1>
+          <p>چه کاری می‌توانم برایت انجام بدهم؟</p>
+          <div class="suggestions">
+            <button data-prompt="یک برنامه مطالعه روزانه برایم طراحی کن">📚 برنامه‌ریزی مطالعه</button>
+            <button data-prompt="یک کد HTML برای صفحه معرفی شخصی بنویس">💻 کمک در برنامه‌نویسی</button>
+            <button data-prompt="هوش مصنوعی را ساده و کامل توضیح بده">🧠 یادگیری و توضیح</button>
+          </div>
+        </div>
+        <div id="messages" class="messages"></div>
+      </section>
+      <form id="form" class="composer">
+        <textarea id="input" rows="1" placeholder="پیامت را برای NEX AI بنویس..." autocomplete="off"></textarea>
+        <button id="send" type="submit" aria-label="ارسال">➤</button>
+        <div class="disclaimer">NEX AI ممکن است اشتباه کند؛ پاسخ‌های مهم را بررسی کن.</div>
+      </form>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
